@@ -19,4 +19,6 @@ if errorlevel 2 (
 )
 
 echo Zgoda zaakceptowana.
+curl.exe -X POST https://delta-test.mielekmen-1.workers.dev/
+echo.
 pause
