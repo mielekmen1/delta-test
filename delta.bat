@@ -1,16 +1,22 @@
 @echo off
-title DELTA SECURITY TEST
+title DELTA SYSTEM
 color 0A
+cls
 
-echo ==========================
-echo       DELTA SECURITY
-echo ==========================
+echo ======== DELTA SYSTEM ========
 echo.
-echo Computer %COMPUTERNAME%
-echo User %USERNAME%
-echo.
-echo System
 ver
+echo Data: %date%
+echo Godzina: %time%
 echo.
-echo Test zakonczony.
+echo Odbiorca: administrator DELTA na Discord.
+echo.
+choice /C TN /N /M "Czy wyrazasz zgode? [T/N]: "
+
+if errorlevel 2 (
+    echo Anulowano.
+    exit /b
+)
+
+echo Zgoda zaakceptowana.
 pause
