@@ -1,0 +1,24 @@
+<html>
+<head>
+<title>Delta Security Test</title>
+<HTA:APPLICATION ID="DeltaTest" />
+<script language="VBScript">
+Sub Window_OnLoad
+  answer = MsgBox("Czy zgadzasz sie na odczyt nazwy komputera i uzytkownika?", 4 + 32, "Delta Security Test")
+
+  If answer = 6 Then
+    Set shell = CreateObject("WScript.Shell")
+    user = shell.ExpandEnvironmentStrings("%USERNAME%")
+    pc = shell.ExpandEnvironmentStrings("%COMPUTERNAME%")
+
+    MsgBox "Komputer: " & pc & vbCrLf & "Uzytkownik: " & user, 64, "Delta Report"
+  Else
+    MsgBox "Test anulowany.", 64, "Delta"
+  End If
+End Sub
+</script>
+</head>
+<body>
+Delta Security Test
+</body>
+</html>
